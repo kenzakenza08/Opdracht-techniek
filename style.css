@@ -1,0 +1,90 @@
+
+@font-face {
+    font-family: 'EricaOne';
+    src: url('EricaOne-Regular.ttf') format('truetype');
+}
+
+body {
+    background-color: #5f6cb5;
+    margin: 0;
+    text-align: center;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Titel */
+h1 {
+    font-family: 'EricaOne', sans-serif;
+    font-size: 90px;
+     text-align: center;
+    font-weight: normal;
+    margin-top: 150px;
+     margin-bottom: -15px;
+    color: #333333;
+}
+
+/* Subtitel */
+h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    color: #3a3939;
+    margin-top: 10px;
+}
+
+
+/* Tussenkopjes */
+h3 {
+    font-family:  Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    color: #1e1e1e;
+    margin-top: 45px;
+    margin-bottom: 15px;
+}
+
+
+p {
+    max-width: 800px;
+    margin: 30px auto;
+    line-height: 1.9;
+    text-align: left;
+    font-size: 20px;
+}
+
+.img {
+    width: 350px;
+    height: auto;
+    position: absolute;
+    top: 350px;
+    right: 50px;
+    border-radius: 15px;
+}
+
+.img-links {
+    width: 350px;
+    height: auto;
+    position: absolute;
+    top: 400px;
+    left: 50px;
+    border-radius: 15px;
+}
+
+.volgende-knop {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8em 1.6em;
+  background-color: #9091dd;
+  color: #3a3540;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 999px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.volgende-knop:hover {
+  background-color: #ada8cc;
+  transform: translateY(-2px);
+}
